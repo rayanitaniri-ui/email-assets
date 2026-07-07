@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 203.47 15.2">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #239498;
+      }
+
+      .cls-2 {
+        fill: #6d6e6e;
+        font-family: Raleway-Bold, Raleway;
+        font-size: 13.8px;
+        font-weight: 700;
+      }
+
+      .cls-2, .cls-3 {
+        isolation: isolate;
+      }
+
+      .cls-4 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        letter-spacing: 0em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-1" d="M.88,2.57c.15-.05.3-.09.47-.09h15.97c.17,0,.32.03.47.09l-7.15,6.74c-.73.69-1.87.69-2.6,0L.88,2.57ZM18.47,14.55c.12-.2.2-.44.2-.7V3.84c0-.18-.04-.35-.1-.51l-6.7,6.31,6.6,4.92ZM11.27,10.19c-.56.48-1.24.72-1.93.72s-1.38-.24-1.93-.72L.82,15.1c.16.07.34.11.53.11h15.97c.19,0,.37-.04.53-.11l-6.58-4.9ZM.1,3.32c-.07.16-.1.33-.1.51v10.01c0,.26.08.49.2.7l6.6-4.92L.1,3.32Z"/>
+      <g class="cls-3">
+        <text class="cls-2" transform="translate(27.3 11.8)"><tspan x="0" y="0">Anass.s@ho</tspan><tspan class="cls-6" x="77.57" y="0">r</tspan><tspan x="82.81" y="0">ae-g</tspan><tspan class="cls-4" x="113.51" y="0">r</tspan><tspan x="118.5" y="0">oup.</tspan><tspan class="cls-5" x="147.24" y="0">c</tspan><tspan x="154.95" y="0">om</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

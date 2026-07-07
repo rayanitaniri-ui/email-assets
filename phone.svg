@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143.92 17.41">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #239498;
+      }
+
+      .cls-2, .cls-3 {
+        isolation: isolate;
+      }
+
+      .cls-4 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-3 {
+        fill: #6d6e6e;
+        font-family: Gotham-Medium, Gotham;
+        font-size: 13.8px;
+        font-weight: 500;
+      }
+
+      .cls-7 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-8 {
+        letter-spacing: 0em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-1" d="M16.85,12.53s-3.5-2.53-4.45-2.35c-.45.08-.71.39-1.23,1.01-.08.1-.28.34-.44.51-.33-.11-.65-.24-.96-.39-1.6-.78-2.89-2.07-3.67-3.67-.15-.31-.28-.63-.39-.96.17-.16.41-.36.51-.44.62-.52.92-.78,1-1.23.16-.94-2.32-4.42-2.35-4.45-.23-.33-.59-.53-.99-.56C2.88,0,0,3.73,0,4.36c0,.04.05,3.75,4.63,8.41,4.66,4.58,8.37,4.63,8.41,4.63.63,0,4.36-2.88,4.36-3.89-.03-.4-.23-.76-.56-.99h0Z"/>
+      <g class="cls-2">
+        <text class="cls-3" transform="translate(26.67 12.03)"><tspan x="0" y="0">+9</tspan><tspan class="cls-6" x="17.88" y="0">6</tspan><tspan class="cls-4" x="26.76" y="0">1 </tspan><tspan class="cls-8" x="36.36" y="0">7</tspan><tspan x="44.63" y="0">8 </tspan><tspan class="cls-7" x="57.46" y="0">7</tspan><tspan class="cls-5" x="65.73" y="0">8 68 77</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
